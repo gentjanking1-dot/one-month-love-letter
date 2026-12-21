@@ -1,7 +1,0 @@
-const answer=document.querySelector('#answer');
-document.querySelector('#yesBtn').addEventListener('click',()=>{answer.textContent='YAY! You just made this little website happier. ♡';hearts()});
-document.querySelector('#noBtn').addEventListener('click',()=>{answer.textContent='Hmm… I think you meant YES. Try again? 😄';});
-document.querySelectorAll('.option').forEach(button=>button.addEventListener('click',()=>{document.querySelector('#quizResult').textContent=button.textContent.includes('Everything')?'Correct answer! Every little thing about you. ♡':'That is definitely one of the things… but the answer is EVERYTHING about you. ♡';}));
-document.querySelector('#giftBtn').addEventListener('click',()=>{const m=document.querySelector('#giftMessage');m.hidden=!m.hidden;document.querySelector('#giftBtn').textContent=m.hidden?'Open your surprise ✨':'Close surprise ♡';if(!m.hidden)hearts()});
-document.querySelector('#loveBtn').addEventListener('click',()=>{document.querySelector('#loveResult').textContent='A little love sent straight to you, Angjeliki! ♥';hearts()});
-function hearts(){for(let i=0;i<16;i++){const h=document.createElement('span');h.className='burst';h.textContent=['♡','♥','✦'][i%3];h.style.left=(10+Math.random()*80)+'vw';h.style.animationDelay=(Math.random()*.4)+'s';document.body.appendChild(h);setTimeout(()=>h.remove(),2200)}}
